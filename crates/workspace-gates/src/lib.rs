@@ -3,3 +3,4 @@
 //! repository, CLAUDE.md "Testing framework") and `markdown_placement.rs` (Markdown only where
 //! it is not documentation of code, CLAUDE.md "Documentation"), both over the repository walk
 //! in `tests/support/repo_walk.rs`. There is deliberately no library code here.
+#![forbid(unsafe_code)]
