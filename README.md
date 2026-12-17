@@ -31,7 +31,7 @@ Chrome 91+, Firefox 89+, Safari 16.4+), so the page never blocks. The page fetch
 another), checks its size and SHA-256, and keeps it in the Cache API, so a second visit
 downloads nothing.
 
-![The demo after transcribing en_daniel.wav](docs/demo.png)
+[![The demo after transcribing en_daniel.wav](docs/demo.png)](https://larsbrubaker.github.io/whistle-rust/)
 
 The same UI also runs as a desktop app on macOS, Windows and Linux (`cd demo && cargo run -p
 whistle-demo-native --release`): press Record and speak, or pick, drop or name a WAV file,
